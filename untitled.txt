@@ -1,0 +1,17 @@
+document.getElementById("bookingForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  let name = document.getElementById("name").value;
+  let phone = document.getElementById("phone").value;
+  let date = document.getElementById("date").value;
+  let test = document.getElementById("test").value;
+
+  let message =
+    `Diagnostic Lab Booking:%0A` +
+    `Name: ${name}%0A` +
+    `Phone: ${phone}%0A` +
+    `Date: ${date}%0A` +
+    `Test: ${test}`;
+
+  window.open(`https://wa.me/92XXXXXXXXXX?text=${message}`, "_blank");
+});
